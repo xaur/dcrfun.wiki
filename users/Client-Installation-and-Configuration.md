@@ -5,7 +5,7 @@
 The DEX client can be installed in one of the following ways. Download the
 application from *just one* of the following locations:
 
-* Download the standalone DEX client for your operating system for the [latest
+* Download the **standalone DEX client** for your operating system for the [latest
   release on GitHub](https://github.com/decred/dcrdex/releases). Extract the
   "dexc" executable from the archive and run it. Open any web browser to the
   link shown by the application. You may also put the **dexc** executable's
