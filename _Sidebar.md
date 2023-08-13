@@ -14,7 +14,7 @@
 
 - [Client Control API](Client-control-API)
 - [Contribution Guide](Contribution-Guide)
-- [Getting Started With Fuzzing](Getting Started With Fuzzing)
+- [Getting Started With Fuzzing](Getting-Started-With-Fuzzing)
 - [Localization and Translation](Localization-and-Translation)
 - [Simnet Testing](Simnet-Testing)
 - [Test App Server](Test-App-Server)
