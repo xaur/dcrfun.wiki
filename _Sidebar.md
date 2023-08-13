@@ -1,7 +1,21 @@
-## User Guide
+## User Guides
 
-- [Client applications](Client-applications)
+- [Client Applications](Client-applications)
+- [Client Installation and Configuration](Client-Installation-and-Configuration)
+- [Ethereum](Ethereum)
+- [Native BTC Wallet Recovery and Rescanning](Native-BTC-Wallet-Recovery-and-Rescanning.md)
 
-## Server Admin Guide
+## Server Admin Guides
 
-## Developer Guide
+- [Server Admin](Server-Admin)
+- [Server Installation](Server-Installation)
+
+## Developer Guides
+
+- [Client Control API](Client-control-API)
+- [Contribution Guide](Contribution-Guide)
+- [Getting Started With Fuzzing](Getting Started With Fuzzing)
+- [Localization and Translation](Localization-and-Translation)
+- [Simnet Testing](Simnet-Testing)
+- [Test App Server](Test-App-Server)
+- [Testnet Testing](Testnet-Testing)
