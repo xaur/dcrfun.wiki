@@ -1,6 +1,6 @@
 ## User Guide
 
-- [Client applications](Client-applications.md)
+- [Client applications](Client-applications)
 
 ## Server Admin Guide
 
