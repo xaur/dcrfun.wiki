@@ -20,7 +20,7 @@
 - [**Test App Server**](Test-App-Server)
 - [**Testnet Testing**](Testnet-Testing)
 
-### H3 [Client Control API](Client-control-API)
+### - [Client Control API](Client-control-API)
 
 #### H4 Developer Guides
 
